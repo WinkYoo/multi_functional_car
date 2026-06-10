@@ -1,0 +1,8 @@
+电池：
+由于没有电阻所以这里测量开发板上的3.3v——PB1接到3.3v
+
+OLED：
+vcc：3.3v
+gnd：gnd
+scl：PB6
+sda：PB7
